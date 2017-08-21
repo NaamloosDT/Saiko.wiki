@@ -81,7 +81,10 @@ Allows bot owner to set the bot's avatar by URL.
 Allows bot owner to make the bot leave multiple guilds.
 
 ### Eval
-Allows bot owner to evaluate C# code
+Allows bot owner to evaluate C# code.
+
+### Sudo
+Allows bot owner to execute any command as any user.
 
 ## Randomized commands
 Can be executed by +=random [Command]
@@ -117,10 +120,10 @@ Allows you to evaluate regexes on webpages.
 Can be executed by +=weeb [Command]
 
 ### Anime
-MyAnimeList Anime lookup
+MyAnimeList Anime lookup.
 
 ### Manga
-MyAnimeList Manga lookup
+MyAnimeList Manga lookup.
 
 ### Safebooru
 Grabs images from safebooru.org.
